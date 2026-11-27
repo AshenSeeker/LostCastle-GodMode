@@ -1,0 +1,10 @@
+# 编译中间产物
+*.pdb
+*.obj
+*.cache
+
+# 编辑器/系统杂项
+.vs/
+.idea/
+Thumbs.db
+desktop.ini
