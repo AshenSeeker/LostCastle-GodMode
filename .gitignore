@@ -3,6 +3,10 @@
 *.obj
 *.cache
 
+# 打包临时目录与产物（Release 附件单独上传，不入库）
+_pack/
+*.zip
+
 # 编辑器/系统杂项
 .vs/
 .idea/

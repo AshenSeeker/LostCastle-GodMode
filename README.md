@@ -136,8 +136,31 @@ BepInEx\
 
 **杀软报毒？**
 BepInEx 的 `winhttp.dll` 靠 DLL 劫持工作，报毒是这类工具的常态。
-本仓库的 DLL 是从 `src\GodModePlugin.cs` 编出来的，40 来行，自己看一眼就知道干了什么 ——
+本仓库的 DLL 是从 `src\GodModePlugin.cs` 编出来的，90 行，自己看一眼就知道干了什么 ——
 不放心就自己 `build.ps1` 重编一份。
+
+**校验下载的东西有没有被动过**
+
+`v1.0.0` 的 `LostCastleGodMode.zip`：
+
+```
+SHA256  AF9E9B06B05A364B6D24D481634CB5A91C6B24E87CBC569ECC8AAD3E2D747915
+```
+
+解压出来的 `LostCastleGodMode.dll`（4608 bytes）：
+
+```
+SHA256  4249947F28081FA51BA884F63DA6781225A568B8D0D2BB8FD04529891BBF538B
+```
+
+PowerShell 里对一下：
+
+```powershell
+Get-FileHash .\LostCastleGodMode.dll -Algorithm SHA256
+```
+
+> 注意：自己重新编译出来的 DLL 哈希**不会**和这个一样（编译器嵌了时间戳）。
+> 想确认自己编的那份对不对，看日志里的 `damage hooks=3` 更实在。
 
 ---
 
