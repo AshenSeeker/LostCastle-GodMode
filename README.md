@@ -166,8 +166,7 @@ Get-FileHash .\LostCastleGodMode.dll -Algorithm SHA256
 
 ## 免责
 
-仅供单机娱乐。这是**单机 PVE** 游戏，官方没有反作弊（本插件开发时全目录扫过，
-无 EasyAntiCheat / BattlEye / 任何校验），社区里 BepInEx 插件也一堆。但：
+仅供单机娱乐。这是单机 PVE 游戏，用它是你自己的选择：
 
 - 出任何问题（存档损坏、成就失效、Steam 完整性校验报错、账号风险）**自己承担**
 - 别联网联机用
